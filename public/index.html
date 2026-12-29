@@ -1,0 +1,15 @@
+<link rel="stylesheet" href="style.css">
+<h1>Mini Social</h1>
+<input id="username" placeholder="Username">
+<input id="password" type="password" placeholder="Password">
+<button onclick="send('register')">Register</button>
+<button onclick="send('login')">Login</button>
+<p id="msg"></p>
+<input id="bio" placeholder="Your bio">
+<button onclick="saveBio()">Save Bio</button>
+<div id="profile"></div>
+<hr>
+<textarea id="content" placeholder="What's on your mind?"></textarea>
+<button onclick="createPost()">Post</button>
+<div id="posts"></div>
+<script src="app.js"></script>
