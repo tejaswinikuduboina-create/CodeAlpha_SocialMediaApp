@@ -72,3 +72,10 @@ GitHub: https://github.com/tejaswinikuduboina-create
 
 CodeAlpha – Full Stack Development Internship
 
+I sincerely thank CodeAlpha for providing me with
+the opportunity to work on this project as part of
+the Full Stack Development Internship.
+
+This project helped me improve my practical
+knowledge of web development and backend integration.
+
